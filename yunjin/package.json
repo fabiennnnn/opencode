@@ -1,0 +1,15 @@
+{
+  "name": "dan-koe-articles-archive",
+  "version": "1.0.0",
+  "description": "Dan Koe Articles Archive - 72 articles saved as PDFs",
+  "type": "module",
+  "scripts": {
+    "download": "node batch_download.mjs",
+    "verify": "node final_verify.mjs",
+    "check": "node check_content.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "playwright": "^1.58.0"
+  }
+}

@@ -1,0 +1,50 @@
+工具,分类,功能描述,快捷键(Mac),快捷键(Windows/Linux),备注
+OpenCode CLI,Leader键,Leader键前缀,ctrl+x,ctrl+x,大多数快捷键需要先按leader键
+OpenCode CLI,会话管理,新建会话,ctrl+x n,ctrl+x n,
+OpenCode CLI,会话管理,会话列表,ctrl+x l,ctrl+x l,
+OpenCode CLI,会话管理,时间线视图,ctrl+x g,ctrl+x g,
+OpenCode CLI,会话管理,压缩会话,ctrl+x c,ctrl+x c,
+OpenCode CLI,会话管理,中断会话,escape,escape,
+OpenCode CLI,会话管理,会话分享,ctrl+x s,ctrl+x s,
+OpenCode CLI,会话管理,取消分享,ctrl+x u,ctrl+x u,
+OpenCode CLI,会话管理,会话导出,ctrl+x x,ctrl+x x,
+OpenCode CLI,导航编辑,上翻页,pageup或ctrl+alt+b,pageup或ctrl+alt+b,
+OpenCode CLI,导航编辑,下翻页,pagedown或ctrl+alt+f,pagedown或ctrl+alt+f,
+OpenCode CLI,导航编辑,第一行消息,ctrl+g或home,ctrl+g或home,
+OpenCode CLI,导航编辑,最后一行消息,ctrl+alt+g或end,ctrl+alt+g或end,
+OpenCode CLI,导航编辑,上移一行,ctrl+alt+y,ctrl+alt+y,
+OpenCode CLI,导航编辑,下移一行,ctrl+alt+e,ctrl+alt+e,
+OpenCode CLI,导航编辑,上翻半页,ctrl+alt+u,ctrl+alt+u,
+OpenCode CLI,导航编辑,下翻半页,ctrl+alt+d,ctrl+alt+d,
+OpenCode CLI,导航编辑,撤销操作,ctrl+x u,ctrl+x u,
+OpenCode CLI,导航编辑,重做操作,ctrl+x r,ctrl+x r,
+OpenCode CLI,导航编辑,复制消息,ctrl+x y,ctrl+x y,
+OpenCode CLI,输入控制,提交输入,return,return,
+OpenCode CLI,输入控制,新建一行,shift+return或ctrl+return或alt+return,shift+return或ctrl+return或alt+return,
+OpenCode CLI,输入控制,删除行,ctrl+shift+d,ctrl+shift+d,
+OpenCode CLI,输入控制,清空输入,ctrl+c,ctrl+c,
+OpenCode CLI,输入控制,粘贴内容,ctrl+v,ctrl+v,
+OpenCode CLI,模型命令,命令列表,ctrl+p,ctrl+p,
+OpenCode CLI,模型命令,向前循环模型,f2,f2,
+OpenCode CLI,模型命令,向后循环模型,shift+f2,shift+f2,
+OpenCode CLI,模型命令,变体循环,ctrl+t,ctrl+t,
+OpenCode CLI,模型命令,模型列表,ctrl+x m,ctrl+x m,
+OpenCode CLI,其他操作,退出应用,ctrl+c或ctrl+d或ctrl+x q,ctrl+c或ctrl+d或ctrl+x q,
+OpenCode CLI,其他操作,打开编辑器,ctrl+x e,ctrl+x e,
+OpenCode CLI,其他操作,主题列表,ctrl+x t,ctrl+x t,
+OpenCode CLI,其他操作,切换侧边栏,ctrl+x b,ctrl+x b,
+OpenCode CLI,其他操作,状态视图,ctrl+x s,ctrl+x s,
+OpenCode CLI,其他操作,工具详情,ctrl+x d,ctrl+x d,
+OpenCode CLI,其他操作,切换详情视图,ctrl+x d,ctrl+x d,
+OpenCode CLI,其他操作,项目初始化,ctrl+x i,ctrl+x i,
+Claude Code VS Code,编辑功能,插入@-提及引用,alt+k,alt+k,编辑器文本焦点时
+Claude Code VS Code,编辑功能,插入@-提及引用(备用),cmd+alt+K,ctrl+alt+K,编辑器文本焦点时
+Claude Code VS Code,界面控制,聚焦Claude输入,cmd+escape,ctrl+escape,编辑器有文本焦点时
+Claude Code VS Code,界面控制,取消聚焦Claude输入,cmd+escape,ctrl+escape,编辑器无文本焦点时
+Claude Code VS Code,界面控制,在新标签页打开Claude,cmd+shift+escape,ctrl+shift+escape,
+Claude Code VS Code,会话管理,新建对话,cmd+n,ctrl+n,启用新对话快捷键且Claude面板激活时
+Claude Code VS Code,终端模式,在终端中打开Claude,cmd+escape,ctrl+escape,配置为使用终端时
+Claude Code VS Code,编辑功能,接受建议的更改,通过UI按钮,通过UI按钮,查看建议的更改时
+Claude Code VS Code,编辑功能,拒绝建议的更改,通过UI按钮,通过UI按钮,查看建议的更改时
+Claude Code VS Code,其他功能,显示日志,通过命令面板,通过命令面板,
+Claude Code VSCode,其他功能,打开引导教程,通过命令面板,通过命令面板,
